@@ -1,0 +1,10 @@
+{
+  "name": "Currency Converter",
+  "description": "A live, real-time currency converter supporting PKR, USD, EUR, and more. Designed by Ashna Amir.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
